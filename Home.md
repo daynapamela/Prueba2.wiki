@@ -1,6 +1,19 @@
 ![](http://i64.tinypic.com/xdwldu.jpg)
 ***
+<HTML>
 
+      <HEAD>
+      <TITLE>
+      Primera página con frames
+      </TITLE>
+      </HEAD>
+
+      <FRAMESET COLS="20%,80%">
+      <FRAME SRC="izquierd.htm">
+      <FRAME SRC="derecha.htm">
+      </FRAMESET>
+
+      </HTML>
 <HTML>
 
 <HEAD>
