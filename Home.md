@@ -1,8 +1,9 @@
 ![](http://i64.tinypic.com/xdwldu.jpg)
+<img src="http://i64.tinypic.com/xdwldu.jpg">
 ***
 <TABLE> 
          <TR> 
-         <TD> ![](http://i64.tinypic.com/xdwldu.jpg) </TD> 
+         <TD> <img src="http://i64.tinypic.com/xdwldu.jpg"> </TD> 
          <TD> celda(1,2) </TD> 
          <TD> celda(1,3) </TD> 
          </TR> 
