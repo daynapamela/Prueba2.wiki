@@ -2,7 +2,7 @@
 ***
 <TABLE> 
          <TR> 
-         <TD> celda(1,1) </TD> 
+         <TD> ![](http://i64.tinypic.com/xdwldu.jpg) </TD> 
          <TD> celda(1,2) </TD> 
          <TD> celda(1,3) </TD> 
          </TR> 
