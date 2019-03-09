@@ -6,7 +6,7 @@
 <BODY>
 <TABLE align="center" width="50%" height="150" border="0" cellspacing="2" cellpadding="2">
 <TR>
-<TD>Celda 1</TD>
+Celda 1
 <TD>Celda 2</TD>
 </TR>
 <TR>
