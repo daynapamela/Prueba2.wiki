@@ -39,3 +39,12 @@
           <td>16:00 - 20:00</td>
         </tr>
         </table>
+
+
+<table width="440" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td style="background-color:rgba(0, 0, 0, 0); align="left"> fondo transparente </td>
+
+</tr>
+
+</able>
