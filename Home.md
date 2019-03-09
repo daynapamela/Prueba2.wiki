@@ -2,7 +2,6 @@
 ***
 <HTML>
 <HEAD>
-<TITLE>Ejemplo 4</TITLE>
 </HEAD>
 <BODY>
 <TABLE align="center" width="50%" height="150" border="1" cellspacing="2" cellpadding="2" bordercolor="red">
