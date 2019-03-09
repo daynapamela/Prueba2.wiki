@@ -31,26 +31,26 @@ font-size: 10pt;
 margin-top: 3px;
 margin-bottom:20px;
 }
-    /*]]>*/
-    </style>
-    <script type="text/javascript">
-    //<![CDATA[
-    function contenido(cual){
-    var capas = new Array("Uno", "Dos", "Tres");
-    for(var i in capas){
-    var e = document.getElementById(capas[i]);
-    capas[i] == cual?e.style.display='block':e.style.display='none';        
-    }
-    }
-    //]]>
-    </script>
-    </head>
-    <body>
-    <p onclick="contenido('Uno')" >uno</p>
-    <div id="Uno">Texto uno</div>
-    <p onclick="contenido('Dos')" >dos</p>
-    <div id="Dos">Texto dos</div>
-    <p onclick="contenido('Tres')" >tres</p>
-    <div id="Tres">Texto tres</div>
-    </body>
-    </html>
+/*]]>*/
+</style>
+<script type="text/javascript">
+//<![CDATA[
+function contenido(cual){
+var capas = new Array("Uno", "Dos", "Tres");
+for(var i in capas){
+var e = document.getElementById(capas[i]);
+capas[i] == cual?e.style.display='block':e.style.display='none';        
+}
+}
+//]]>
+</script>
+</head>
+<body>
+<p onclick="contenido('Uno')" >uno</p>
+<div id="Uno">Texto uno</div>
+<p onclick="contenido('Dos')" >dos</p>
+<div id="Dos">Texto dos</div>
+<p onclick="contenido('Tres')" >tres</p>
+<div id="Tres">Texto tres</div>
+</body>
+</html>
