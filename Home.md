@@ -48,3 +48,18 @@
 </tr>
 
 </able>
+
+<FRAMESET ROWS=75,*>
+
+           <FRAME SRC="frames1.htm" >
+           <FRAME SRC="frames2.htm" >
+
+     </FRAMESET>
+
+     <NOFRAMES>
+         <BODY>
+             Lo siento,su navegador no soporta frames.
+             Pulse <a href="frames1.htm>aquí </A> 
+             para acceder a los contenidos de estas páginas.
+         </BODY>
+     </NOFRAMES>
