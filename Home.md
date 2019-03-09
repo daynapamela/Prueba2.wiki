@@ -4,7 +4,7 @@
 <HEAD>
 </HEAD>
 <BODY>
-<TABLE align="center" width="50%" height="150" border="1" cellspacing="2" cellpadding="2" bordercolor:rgba(0, 0, 0, 0)>
+<TABLE align="center" width="50%" height="150" border="0" cellspacing="2" cellpadding="2" bordercolor:rgba(0, 0, 0, 0)>
 <TR>
 <TD>Celda 1</TD>
 <TD>Celda 2</TD>
