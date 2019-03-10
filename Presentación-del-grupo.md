@@ -1,0 +1,1 @@
+# El grupo está conformado por: Dayna Arroyo y Andrey Navarro
