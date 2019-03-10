@@ -5,4 +5,4 @@ El grupo está conformado por: Dayna Arroyo y Andrey Navarro
 ***
 <a href="https://github.com/daynapamela/Wiki-Redes/wiki/Explicaci%C3%B3n-sobre-los-protocolos-de-enrutamiento-OSPF-e-IGRP"><img src="http://i64.tinypic.com/xdwldu.jpg"></a>
 
-<font face="Comic Sans MS,arial,verdana">Este texto tiene otra tipografía</font> 
+<font color="red">Este texto está en rojo</font>
